@@ -1,6 +1,6 @@
 # 🐳 Docker RAG Assistant
 
-A fully local, zero-hallucination question-answering chatbot over verified Docker documentation. Built with **Streamlit**, **LlamaIndex**, **ChromaDB**, and **Ollama** — no cloud APIs, no data leaves your machine.
+A fully local, zero-hallucination question-answering chatbot over verified Docker documentation. Built with **Streamlit**, **LlamaIndex**, **ChromaDB**, and **Ollama**,  no cloud APIs, no data leaves your machine.
 
 ---
 

@@ -1,0 +1,34 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Git line-ending normalisation
+# Ensures consistent LF in the repo on all platforms;
+# Windows checkouts get CRLF automatically via core.autocrlf
+# ─────────────────────────────────────────────────────────────────────────────
+
+# Default: normalise all text files to LF in the repo
+* text=auto eol=lf
+
+# Source code — always LF
+*.py    text eol=lf
+*.md    text eol=lf
+*.txt   text eol=lf
+*.toml  text eol=lf
+*.yml   text eol=lf
+*.yaml  text eol=lf
+*.json  text eol=lf
+*.sh    text eol=lf
+
+# Git config files
+.gitignore      text eol=lf
+.gitattributes  text eol=lf
+
+# Binary assets — no line-ending conversion
+*.png   binary
+*.webp  binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.ico   binary
+*.svg   binary
+*.gliffy binary
+*.pkl   binary
+*.bin   binary
